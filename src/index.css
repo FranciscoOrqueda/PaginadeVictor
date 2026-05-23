@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-300: #fde047;
+  --color-gold-400: #facc15;
+  --color-gold-500: #eab308;
+  --color-gold-600: #ca8a04;
+  
+  --color-dark-bg: #050505;
+  --color-dark-card: rgba(26, 26, 26, 0.6);
+  --color-dark-border: rgba(255, 255, 255, 0.1);
+  --color-dark-border-gold: rgba(234, 179, 8, 0.3);
+}
+
+@layer base {
+  :root {
+    font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-dark-bg);
+    color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Glassmorphism utility classes */
+@layer utilities {
+  .glass-card {
+    background-color: var(--color-dark-card);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--color-dark-border);
+  }
+  
+  .glass-card-gold {
+    background-color: var(--color-dark-card);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--color-dark-border-gold);
+    box-shadow: 0 4px 30px rgba(234, 179, 8, 0.1);
+  }
+
+  .text-gradient {
+    background: linear-gradient(to right, #fde047, #eab308);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-ticker {
+  animation: ticker 40s linear infinite;
+}
