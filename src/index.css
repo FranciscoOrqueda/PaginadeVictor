@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-gold-300: #fde047;
-  --color-gold-400: #facc15;
-  --color-gold-500: #eab308;
-  --color-gold-600: #ca8a04;
+  --color-emerald-300: #34d399; /* original 400 */
+  --color-emerald-400: #10b981; /* original 500 */
+  --color-emerald-500: #047857; /* deeper green (emerald-700) */
+  --color-emerald-600: #064e3b; /* very dark green (emerald-900) */
   
-  --color-dark-bg: #050505;
-  --color-dark-card: rgba(26, 26, 26, 0.6);
-  --color-dark-border: rgba(255, 255, 255, 0.1);
-  --color-dark-border-gold: rgba(234, 179, 8, 0.3);
+  --color-dark-bg: #020617; /* Very dark slate/blue */
+  --color-dark-card: rgba(15, 23, 42, 0.6);
+  --color-dark-border: rgba(255, 255, 255, 0.05);
+  --color-dark-border-emerald: rgba(4, 120, 87, 0.3); /* using the new 500 */
 }
 
 @layer base {
@@ -38,16 +38,16 @@
     border: 1px solid var(--color-dark-border);
   }
   
-  .glass-card-gold {
+  .glass-card-emerald {
     background-color: var(--color-dark-card);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid var(--color-dark-border-gold);
-    box-shadow: 0 4px 30px rgba(234, 179, 8, 0.1);
+    border: 1px solid var(--color-dark-border-emerald);
+    box-shadow: 0 4px 30px rgba(16, 185, 129, 0.15);
   }
 
   .text-gradient {
-    background: linear-gradient(to right, #fde047, #eab308);
+    background: linear-gradient(to right, #6ee7b7, #10b981);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

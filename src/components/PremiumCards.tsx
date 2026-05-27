@@ -35,7 +35,7 @@ export default function PremiumCards() {
   return (
     <section className="py-32 relative overflow-hidden bg-black flex flex-col items-center justify-center">
       {/* Resplandor radial de fondo */}
-      <div className="absolute inset-0 bg-yellow-500/5 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-yellow-900/20 via-black to-black pointer-events-none" />
+      <div className="absolute inset-0 bg-emerald-500/5 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-emerald-900/20 via-black to-black pointer-events-none" />
       
       <div className="text-center z-10 mb-20 px-6 pointer-events-none">
         <h2 className="text-4xl md:text-5xl font-bold mb-4">
@@ -80,19 +80,19 @@ export default function PremiumCards() {
 
           {/* Gold Card */}
           <div
-            className="absolute w-72 h-44 rounded-2xl bg-gradient-to-br from-yellow-600 via-yellow-400 to-yellow-600 p-5 shadow-[0_20px_50px_rgba(0,0,0,0.5)] flex flex-col justify-between border border-yellow-300/60 pointer-events-none"
+            className="absolute w-72 h-44 rounded-2xl bg-gradient-to-br from-emerald-600 via-emerald-400 to-emerald-600 p-5 shadow-[0_20px_50px_rgba(0,0,0,0.5)] flex flex-col justify-between border border-emerald-300/60 pointer-events-none"
             style={{ transform: "translateZ(-20px) translateX(70px) rotateY(15deg)" }}
           >
             <div className="flex justify-between items-start">
-               <div className="text-yellow-900 font-bold text-[10px] tracking-widest">GOLD</div>
-               <div className="w-10 h-8 bg-yellow-300/80 rounded-md border border-yellow-500/50 shadow-inner"></div>
+               <div className="text-emerald-900 font-bold text-[10px] tracking-widest">GOLD</div>
+               <div className="w-10 h-8 bg-emerald-300/80 rounded-md border border-emerald-500/50 shadow-inner"></div>
             </div>
             <div className="flex-grow flex items-center justify-center opacity-30">
-               <span className="font-serif font-bold text-yellow-900 text-sm tracking-[0.2em] text-center leading-tight">AMERICAN<br/>EXPRESS</span>
+               <span className="font-serif font-bold text-emerald-900 text-sm tracking-[0.2em] text-center leading-tight">AMERICAN<br/>EXPRESS</span>
             </div>
             <div>
-              <div className="font-mono text-yellow-900 tracking-widest text-sm mb-1 drop-shadow-sm">3759  876543  21002</div>
-              <div className="text-[10px] text-yellow-900 font-bold uppercase tracking-wider">Victor S.</div>
+              <div className="font-mono text-emerald-900 tracking-widest text-sm mb-1 drop-shadow-sm">3759  876543  21002</div>
+              <div className="text-[10px] text-emerald-900 font-bold uppercase tracking-wider">Victor S.</div>
             </div>
           </div>
 

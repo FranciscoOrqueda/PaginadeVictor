@@ -63,7 +63,7 @@ export default function SuccessCases() {
   return (
     <section id="casos-exito" className="py-24 relative overflow-hidden">
       {/* Elementos decorativos de fondo */}
-      <div className="absolute top-1/2 left-0 w-72 h-72 bg-yellow-500/5 rounded-full blur-[80px] -z-10" />
+      <div className="absolute top-1/2 left-0 w-72 h-72 bg-emerald-500/5 rounded-full blur-[80px] -z-10" />
       
       <div className="container mx-auto px-4 md:px-12">
         <div className="text-center mb-12">
@@ -92,14 +92,14 @@ export default function SuccessCases() {
           {/* Botones de navegación (Desktop) */}
           <button 
             onClick={scrollPrev}
-            className="hidden md:flex absolute -left-16 top-1/2 -translate-y-1/2 w-12 h-12 bg-black border border-yellow-500/30 rounded-full items-center justify-center text-yellow-500 hover:bg-yellow-500 hover:text-black transition-colors z-20"
+            className="hidden md:flex absolute -left-16 top-1/2 -translate-y-1/2 w-12 h-12 bg-black border border-emerald-500/30 rounded-full items-center justify-center text-emerald-500 hover:bg-emerald-500 hover:text-black transition-colors z-20"
           >
             <ChevronLeft className="w-6 h-6" />
           </button>
           
           <button 
             onClick={scrollNext}
-            className="hidden md:flex absolute -right-16 top-1/2 -translate-y-1/2 w-12 h-12 bg-black border border-yellow-500/30 rounded-full items-center justify-center text-yellow-500 hover:bg-yellow-500 hover:text-black transition-colors z-20"
+            className="hidden md:flex absolute -right-16 top-1/2 -translate-y-1/2 w-12 h-12 bg-black border border-emerald-500/30 rounded-full items-center justify-center text-emerald-500 hover:bg-emerald-500 hover:text-black transition-colors z-20"
           >
             <ChevronRight className="w-6 h-6" />
           </button>
@@ -112,11 +112,11 @@ export default function SuccessCases() {
                   key={idx}
                   className="flex-[0_0_100%] min-w-0 pl-4"
                 >
-                  <div className="glass-card-gold p-4 md:p-8 rounded-3xl relative flex flex-col group h-full">
+                  <div className="glass-card-emerald p-4 md:p-8 rounded-3xl relative flex flex-col group h-full">
                     {/* Contenedor del Video - Mucho más alto en móvil */}
-                    <div className="relative aspect-[3/4] sm:aspect-square md:aspect-video rounded-2xl overflow-hidden mb-6 cursor-pointer border border-white/10 group-hover:border-yellow-500/50 transition-all duration-500">
+                    <div className="relative aspect-[3/4] sm:aspect-square md:aspect-video rounded-2xl overflow-hidden mb-6 cursor-pointer border border-white/10 group-hover:border-emerald-500/50 transition-all duration-500">
                       <div className="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition-colors duration-500 z-10 flex items-center justify-center">
-                        <div className="w-14 h-14 md:w-16 md:h-16 bg-yellow-500 rounded-full flex items-center justify-center text-black shadow-[0_0_30px_rgba(234,179,8,0.5)] transform group-hover:scale-110 transition-transform duration-300">
+                        <div className="w-14 h-14 md:w-16 md:h-16 bg-emerald-500 rounded-full flex items-center justify-center text-black shadow-[0_0_30px_rgba(234,179,8,0.5)] transform group-hover:scale-110 transition-transform duration-300">
                           <PlayCircle className="w-8 h-8 md:ml-1" />
                         </div>
                       </div>
@@ -134,7 +134,7 @@ export default function SuccessCases() {
                           <h3 className="font-bold text-xl md:text-2xl">{c.name}</h3>
                           <p className="text-sm text-gray-400">{c.business}</p>
                         </div>
-                        <div className="inline-block px-4 py-2 rounded-full border border-yellow-500/30 bg-yellow-500/10 text-yellow-400 text-xs md:text-sm font-bold text-center w-full sm:w-auto">
+                        <div className="inline-block px-4 py-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-xs md:text-sm font-bold text-center w-full sm:w-auto">
                           {c.result}
                         </div>
                       </div>
@@ -151,7 +151,7 @@ export default function SuccessCases() {
               <div 
                 key={idx} 
                 className={`h-2 rounded-full transition-all duration-300 ${
-                  activeIndex === idx ? 'w-6 bg-yellow-400' : 'w-2 bg-yellow-500/20'
+                  activeIndex === idx ? 'w-6 bg-emerald-400' : 'w-2 bg-emerald-500/20'
                 }`} 
               />
             ))}

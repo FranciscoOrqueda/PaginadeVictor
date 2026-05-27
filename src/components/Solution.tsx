@@ -4,7 +4,7 @@ import { CheckCircle2 } from 'lucide-react';
 export default function Solution() {
   return (
     <section className="py-24 relative overflow-hidden bg-gradient-to-b from-black via-zinc-900/30 to-black">
-      <div className="absolute top-1/2 right-0 w-96 h-96 bg-yellow-500/10 rounded-full blur-[100px] -z-10" />
+      <div className="absolute top-1/2 right-0 w-96 h-96 bg-emerald-500/10 rounded-full blur-[100px] -z-10" />
       
       {/* Icono gigante de fondo (marca de agua) */}
       <CheckCircle2 className="absolute bottom-10 left-4 md:left-10 w-72 h-72 md:w-[400px] md:h-[400px] text-white/20 z-0" />
@@ -19,16 +19,16 @@ export default function Solution() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <div className="glass-card-gold p-8 rounded-2xl">
+            <div className="glass-card-emerald p-8 rounded-2xl">
               <div className="text-center mb-6">
-                <h3 className="text-xl font-bold text-yellow-400">La Ruta al Éxito Financiero</h3>
+                <h3 className="text-xl font-bold text-emerald-400">La Ruta al Éxito Financiero</h3>
               </div>
               <div className="flex flex-col gap-4 relative">
-                <div className="bg-yellow-500/10 border border-yellow-500/20 p-4 rounded-xl text-center text-yellow-100">Auditoría Crediticia Profunda</div>
-                <div className="w-px h-6 bg-yellow-500/50 mx-auto" />
-                <div className="bg-yellow-500/10 border border-yellow-500/20 p-4 rounded-xl text-center text-yellow-100">Disputas Legales (FCRA)</div>
-                <div className="w-px h-6 bg-yellow-500/50 mx-auto" />
-                <div className="bg-yellow-500/20 border border-yellow-400 p-4 rounded-xl text-center text-yellow-400 font-bold">Aumento de Puntaje & Aprobaciones</div>
+                <div className="bg-emerald-500/10 border border-emerald-500/20 p-4 rounded-xl text-center text-emerald-100">Auditoría Crediticia Profunda</div>
+                <div className="w-px h-6 bg-emerald-500/50 mx-auto" />
+                <div className="bg-emerald-500/10 border border-emerald-500/20 p-4 rounded-xl text-center text-emerald-100">Disputas Legales (FCRA)</div>
+                <div className="w-px h-6 bg-emerald-500/50 mx-auto" />
+                <div className="bg-emerald-500/20 border border-emerald-400 p-4 rounded-xl text-center text-emerald-400 font-bold">Aumento de Puntaje & Aprobaciones</div>
               </div>
             </div>
           </motion.div>
@@ -51,7 +51,7 @@ export default function Solution() {
                 'Te asesoramos para reconstruir crédito positivo simultáneamente.'
               ].map((text, i) => (
                 <div key={i} className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-yellow-500 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-6 h-6 text-emerald-500 flex-shrink-0 mt-0.5" />
                   <p className="text-gray-300 text-lg">{text}</p>
                 </div>
               ))}
@@ -60,7 +60,7 @@ export default function Solution() {
             <div className="mt-10">
               <a 
                 href="#cta" 
-                className="inline-block px-8 py-3 rounded-full bg-white/5 border border-yellow-500/30 text-yellow-400 font-semibold hover:bg-yellow-500/10 transition-colors"
+                className="inline-block px-8 py-3 rounded-full bg-white/5 border border-emerald-500/30 text-emerald-400 font-semibold hover:bg-emerald-500/10 transition-colors"
               >
                 Inicia tu Proceso
               </a>

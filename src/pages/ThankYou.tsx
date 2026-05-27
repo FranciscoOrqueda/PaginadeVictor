@@ -8,21 +8,21 @@ export default function ThankYou() {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center text-center p-4 relative overflow-hidden">
       {/* Background glowing effects */}
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-yellow-500/10 rounded-full blur-[100px] -z-10" />
+      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-[100px] -z-10" />
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-red-600/10 rounded-full blur-[100px] -z-10" />
 
       <motion.div 
-        className="glass-card p-10 md:p-12 rounded-3xl max-w-xl w-full flex flex-col items-center relative z-10 border-yellow-500/30"
+        className="glass-card p-10 md:p-12 rounded-3xl max-w-xl w-full flex flex-col items-center relative z-10 border-emerald-500/30"
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.5 }}
       >
-        <div className="w-20 h-20 bg-yellow-500/20 rounded-full flex items-center justify-center mb-6">
-          <AlertCircle className="w-10 h-10 text-yellow-400" />
+        <div className="w-20 h-20 bg-emerald-500/20 rounded-full flex items-center justify-center mb-6">
+          <AlertCircle className="w-10 h-10 text-emerald-400" />
         </div>
         
         <h1 className="text-3xl md:text-4xl font-bold mb-4">
-          ¡Atención! Tu cita <span className="text-yellow-400">NO está confirmada</span> al 100%
+          ¡Atención! Tu cita <span className="text-emerald-400">NO está confirmada</span> al 100%
         </h1>
         
         <p className="text-gray-300 mb-8 text-lg">
